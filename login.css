@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(to right, #cfd9ff, #e2ebff);
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .password-container {
+    position: relative;
+    width: 370px;
+  }
+  
+  .password-container input {
+    width: 100%;
+    padding: 10px 40px 10px 10px; /* ruang buat icon */
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+  }
+
+  .password-container i {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+  }
+
+  
+  .container {
+    display: flex;
+    width: 900px;
+    height: 550px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .page-kiri {
+    background: #DA291C;
+    flex: 1;
+    padding: 60px 40px;
+    position: relative;
+    text-align: center;
+  }
+  
+  .page-kiri  h1 {
+    font-size: 40px;
+    color: #333;
+  }
+  
+  .page-kiri  h1 span {
+    color: #DA291C;
+  }
+  
+  .page-kiri  p {
+    margin-top: 10px;
+    color: #666;
+    font-size: 16px;
+  }
+  
+  .page-kiri  img {
+    width: 70%;
+    margin-top: 40px;
+  }
+  
+  .page-kanan {
+    flex: 1;
+    padding: 60px 40px;
+  }
+  
+  .page-kanan h2 {
+    margin-bottom: 30px;
+    font-size: 26px;
+    color: #333;
+  }
+  
+  .page-kanans h2 span {
+    color: #00c897;
+  }
+  
+  form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  
+  .password-field {
+    position: relative;
+  }
+  
+  .error {
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+  }
+  
+  .login-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #3b82f6, #60a5fa);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .login-btn:hover {
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+  }
+  
+  .links {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+  }
+  
+  .links a {
+    color: #3b82f6;
+    text-decoration: none;
+  }
+  
